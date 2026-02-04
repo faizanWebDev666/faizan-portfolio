@@ -1,6 +1,7 @@
 {
     "version": 2,
     "framework": null,
+    "buildCommand": "composer install --no-dev --optimize-autoloader && php artisan config:cache",
     "functions": {
         "api/index.php": {
             "runtime": "vercel-php@0.6.0"
